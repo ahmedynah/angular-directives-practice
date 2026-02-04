@@ -1,16 +1,16 @@
 <main>
-  <app-learning-resources appLogger />
+  <app-learning-resources />
 
   <hr />
 
-  <app-auth appLogger />
-  <p *appAuth="'admin'" class="protected-content admin" appLogger>
+  <app-auth />
+  <p *appAuth="'admin'" class="protected-content admin">
     This is admin paragraph
   </p>
-  <p *appAuth="'user'" class="protected-content authenticated" appLogger>
+  <p *appAuth="'user'" class="protected-content authenticated">
     This is user paragraph
   </p>
-  <p *appAuth="'guest'" class="protected-content unauthenticated" appLogger>
+  <p *appAuth="'guest'" class="protected-content unauthenticated">
     This is guest paragraph
   </p>
 </main>

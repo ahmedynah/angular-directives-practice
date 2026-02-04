@@ -2,6 +2,7 @@ import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 import { AuthService } from './auth.service';
+import { LoggerDirective } from '../logger.directive';
 
 @Component({
   selector: 'app-auth',
@@ -9,6 +10,11 @@ import { AuthService } from './auth.service';
   imports: [FormsModule],
   templateUrl: './auth.component.html',
   styleUrl: './auth.component.css',
+  hostDirectives: [
+    {
+      directive: LoggerDirective
+    }
+  ]
 })
 export class AuthComponent {
   email = signal('');
